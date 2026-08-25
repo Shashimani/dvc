@@ -1,5 +1,5 @@
 outs:
-- md5: 764ff8fe46597d80d469e951ba76ef5c
-  size: 19360
+- md5: 5b2c1498e51120a54a9d59a547606f79
+  size: 14052
   hash: md5
   path: salary.csv
